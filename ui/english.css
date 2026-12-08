@@ -1,0 +1,66 @@
+.english-block {
+  padding: 10px 0;
+  border-block: 1px solid var(--line);
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+.en-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.en-head strong {
+  font: 650 12px var(--font);
+  color: var(--ink);
+}
+.en-source {
+  max-width: 100%;
+  border: 1px solid var(--line-strong);
+  border-radius: 5px;
+  padding: 3px 4px;
+  background: var(--surface);
+  color: var(--teal);
+  font: 600 12px var(--font);
+}
+.en-senses {
+  font: 400 var(--word-size, 15px)/1.45 var(--serif);
+  color: var(--ink);
+  margin: 0;
+  padding-left: 22px;
+  max-height: 175px;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.en-senses li {
+  padding-left: 2px;
+  margin: 0 0 5px;
+}
+.en-senses li:last-child {
+  margin: 0;
+}
+.en-pos {
+  color: var(--teal);
+  font: 650 11px var(--font);
+  margin-right: 5px;
+}
+.en-example {
+  display: block;
+  color: var(--muted);
+  font: italic 13px/1.45 var(--serif);
+  margin-top: 3px;
+}
+.en-more,
+.english-block .inline-action {
+  justify-self: start;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  color: var(--teal);
+  font-size: 12px;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}

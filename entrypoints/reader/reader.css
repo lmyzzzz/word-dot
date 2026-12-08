@@ -1,0 +1,133 @@
+body {
+  height: 100vh;
+  overflow: hidden;
+}
+#reader-bar {
+  height: 47px;
+  min-height: 47px;
+  border-bottom: 1px solid var(--line);
+  background: var(--surface);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 13px;
+  justify-content: space-between;
+}
+#reader-main {
+  height: calc(100vh - 47px);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+#reader-welcome:not([hidden]) {
+  max-width: 700px;
+  margin: 20px auto;
+  padding-inline: 15px;
+}
+.reader-empty {
+  padding: 26px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: 8px;
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+}
+.reader-empty h1 {
+  font-size: 26px;
+}
+.file-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  clip-path: inset(50%);
+}
+label.ws-btn:focus-within {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+.page-num {
+  width: 58px;
+  appearance: textfield;
+  text-align: center;
+}
+.page-num::-webkit-inner-spin-button {
+  display: none;
+}
+.control-sep {
+  height: 21px;
+  border-left: 1px solid var(--line);
+}
+#pdf-pages {
+  padding: 15px;
+  min-width: max-content;
+}
+.pdf-page {
+  position: relative;
+  background: white;
+  margin: 0 auto 14px;
+  box-shadow: 0 2px 12px #152b2830;
+  direction: ltr;
+}
+.pdf-page canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.textLayer {
+  color-scheme: only light;
+  text-align: initial;
+  position: absolute;
+  inset: 0;
+  overflow: clip;
+  line-height: 1;
+  transform-origin: 0 0;
+  --min-font-size: 1;
+  --text-scale-factor: calc(var(--total-scale-factor) * var(--min-font-size));
+  --min-font-size-inv: calc(1 / var(--min-font-size));
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+}
+.textLayer :is(span, br) {
+  color: transparent;
+  position: absolute;
+  white-space: pre;
+  cursor: text;
+  transform-origin: 0 0;
+}
+.textLayer > :not(.markedContent),
+.textLayer .markedContent span:not(.markedContent) {
+  --font-height: 0;
+  --rotate: 0deg;
+  --scale-x: 1;
+  font-size: calc(var(--text-scale-factor) * var(--font-height));
+  transform: rotate(var(--rotate)) scaleX(var(--scale-x))
+    scale(var(--min-font-size-inv));
+}
+.textLayer .markedContent {
+  display: contents;
+}
+.textLayer span[role="img"] {
+  user-select: none;
+  cursor: default;
+}
+.textLayer ::selection {
+  background: #3e9fcd68;
+  color: transparent;
+}
+@media (max-width: 620px) {
+  .brand-name span,
+  .reader-actions label span {
+    display: none;
+  }
+  #reader-bar {
+    gap: 3px;
+    padding-inline: 4px;
+  }
+  .pdf-controls {
+    gap: 2px;
+  }
+  .pdf-controls .square {
+    width: 27px;
+  }
+}

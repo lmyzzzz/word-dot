@@ -1,0 +1,96 @@
+body {
+  width: 376px;
+  max-width: 100vw;
+  background: var(--surface);
+}
+.popup-head,
+.popup-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--side);
+  padding: 9px 12px;
+}
+.popup-head {
+  border-bottom: 1px solid var(--line);
+}
+.popup-main {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+}
+.popup-main h1 {
+  font-size: 23px;
+  line-height: 1.12;
+  margin-top: -5px;
+}
+.search-line {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px;
+}
+.search-field {
+  position: relative;
+  color: var(--muted);
+}
+.search-field svg {
+  position: absolute;
+  top: 10px;
+  left: 9px;
+  pointer-events: none;
+}
+.search-field input {
+  padding-left: 32px;
+}
+.popup-status {
+  border-block: 1px solid var(--line);
+  padding: 10px 1px;
+}
+.popup-status > .row > svg {
+  color: var(--teal);
+}
+.shortcuts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.shortcut {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 7px;
+  text-align: left;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  min-width: 0;
+}
+.shortcut:hover {
+  background: var(--hover);
+}
+.shortcut .tile-icon {
+  width: 30px;
+  height: 30px;
+}
+.shortcut strong,
+.shortcut small {
+  display: block;
+}
+.shortcut small {
+  color: var(--muted);
+  font-size: 11px;
+}
+.shortcut > svg {
+  margin-left: auto;
+  color: var(--faint);
+}
+.popup-foot {
+  border-top: 1px solid var(--line);
+}
+.result {
+  border: 1px solid var(--line);
+  border-radius: 7px;
+}
+.result .word-body {
+  padding: 12px;
+}

@@ -1,0 +1,7 @@
+{
+  "extensionName": { "message": "词点 WordDot" },
+  "extensionDescription": {
+    "message": "网页与 PDF 划词查义、收藏笔记，在下一篇文章里重遇学过的词。"
+  },
+  "actionTitle": { "message": "词点 WordDot · 快速查词" }
+}

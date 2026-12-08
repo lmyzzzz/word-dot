@@ -1,0 +1,40 @@
+:host {
+  all: initial !important;
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 0 !important;
+  height: 0 !important;
+  z-index: 2147483647 !important;
+  color-scheme: normal !important;
+}
+.ws {
+  position: fixed;
+  width: min(360px, calc(100vw - 16px));
+  max-height: min(585px, calc(100vh - 18px));
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  background: var(--surface);
+  pointer-events: auto;
+}
+.ws:empty {
+  display: none;
+}
+.overlay-top {
+  background: var(--side);
+  border-bottom: 1px solid var(--line);
+  padding: 7px 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.overlay-top .brand-icon {
+  width: 24px;
+  height: 24px;
+}
+.overlay-top strong {
+  font-size: 12px;
+}

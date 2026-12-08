@@ -1,0 +1,7 @@
+{
+  "extensionName": { "message": "WordDot" },
+  "extensionDescription": {
+    "message": "Look up English words on webpages and in PDFs, save your notes, and revisit vocabulary as you read."
+  },
+  "actionTitle": { "message": "WordDot · Quick lookup" }
+}

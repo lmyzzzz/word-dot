@@ -1,0 +1,13 @@
+Open English WordNet, 2025 edition. Copyright the Open English WordNet contributors.
+https://github.com/globalwordnet/english-wordnet/releases/tag/2025-edition
+Licensed under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+WordDot selects single-word entries, joins senses to headwords, keeps the first example for each sense where available, and re-encodes the data in compressed lookup tables.
+
+Webster's Unabridged Dictionary (historical edition).
+The dictionary text was transcribed by Graham Lawrence. Source: https://www.gutenberg.org/ebooks/29765
+Original plain text mirror: https://github.com/matthewreagan/WebstersEnglishDictionary/blob/6fb9c92420c3a323e74ffb9d577409f4431cc42a/WebstersEnglishDictionary.txt
+WordDot extracts definitions independently from the original text. The 1913 text is in the public domain in the United States.
+
+Oxford Dictionaries content is retrieved from the user's Oxford Dictionaries API subscription when selected. No Oxford dictionary data is included in the extension.
+https://developer.oxforddictionaries.com/

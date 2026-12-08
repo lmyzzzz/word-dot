@@ -1,0 +1,12 @@
+::highlight(cidian-revisit) {
+  background-color: var(--cidian-mark, #65bfa15c);
+  text-decoration: underline;
+  text-decoration-color: var(--cidian-edge, #39977e);
+  text-underline-offset: 0.17em;
+}
+@media print {
+  ::highlight(cidian-revisit) {
+    background-color: transparent;
+    text-decoration: none;
+  }
+}
